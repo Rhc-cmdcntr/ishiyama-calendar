@@ -1,7 +1,7 @@
 {
-  "updated": "23 Nov 2026",
-  "windowLabel": "23 Nov 2026 to end May 2027",
-  "nextRefresh": "Mon 30 Nov 2026, 07:00 JST",
+  "updated": "30 Nov 2026",
+  "windowLabel": "30 Nov 2026 to end May 2027",
+  "nextRefresh": "Mon 7 Dec 2026, 07:00 JST",
   "events": [
     {
       "m": "Sep 2026",
@@ -30,19 +30,6 @@
     },
     {
       "m": "Nov 2026",
-      "d": "13",
-      "dow": "Fri",
-      "iso": "2026-11-13",
-      "jp": "石山寺あたら夜もみじ（ライトアップ）",
-      "en": "Autumn-leaves illumination, 17:30-21:00 (last entry 20:30)",
-      "tier": "heavy",
-      "status": "confirmed",
-      "url": "https://www.ishiyamadera.or.jp/guide/event/atarayo",
-      "range": "Nov 13 - 29",
-      "nt": "Confirmed for 2026 (Nov 13-29). Highest-congestion window of the six months."
-    },
-    {
-      "m": "Nov 2026",
       "d": "18",
       "dow": "Wed",
       "iso": "2026-11-18",
@@ -53,19 +40,6 @@
       "url": "https://www.ishiyamadera.or.jp/flower/autumn",
       "range": "~Nov 18 - Dec 5",
       "nt": "Temple states mid-Nov to early Dec."
-    },
-    {
-      "m": "Nov 2026",
-      "d": "21",
-      "dow": "Sat",
-      "iso": "2026-11-21",
-      "jp": "石山寺 紅葉の茶会",
-      "en": "Autumn-leaves tea ceremony",
-      "tier": "heavy",
-      "status": "projected",
-      "url": "https://www.ishiyamadera.or.jp/info/news/12436",
-      "range": "~Nov 21 - 23",
-      "nt": "2025 held Nov 23-24, reservation-based sessions."
     },
     {
       "m": "Dec 2026",
