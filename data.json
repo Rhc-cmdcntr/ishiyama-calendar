@@ -1,57 +1,8 @@
 {
-  "updated": "30 Nov 2026",
-  "windowLabel": "30 Nov 2026 to end May 2027",
-  "nextRefresh": "Mon 7 Dec 2026, 07:00 JST",
+  "updated": "7 Dec 2026",
+  "windowLabel": "7 Dec 2026 to end Jun 2027",
+  "nextRefresh": "Mon 14 Dec 2026, 07:00 JST",
   "events": [
-    {
-      "m": "Sep 2026",
-      "d": "1",
-      "dow": "Tue",
-      "iso": "2026-09-01",
-      "jp": "秋季 石山寺と紫式部展「石山寺と戦国時代」",
-      "en": "Autumn exhibition: Ishiyama-dera & Murasaki Shikibu (Warring States era)",
-      "tier": "heavy",
-      "status": "confirmed",
-      "url": "https://www.ishiyamadera.or.jp/guide/event/shikibuten/shikibuten-2026-autumn",
-      "range": "Sep 1 - Nov 30",
-      "nt": "2026 theme: the Warring States era."
-    },
-    {
-      "m": "Sep 2026",
-      "d": "19",
-      "dow": "Sat",
-      "iso": "2026-09-19",
-      "jp": "本堂内陣特別拝観（秋季）",
-      "en": "Inner-sanctuary special viewing (autumn session)",
-      "tier": "heavy",
-      "status": "confirmed",
-      "url": "https://www.ishiyamadera.or.jp/info/news/12921",
-      "range": "Sep 19 - Dec 5"
-    },
-    {
-      "m": "Nov 2026",
-      "d": "18",
-      "dow": "Wed",
-      "iso": "2026-11-18",
-      "jp": "紅葉 見頃（ピーク）",
-      "en": "Autumn-leaves peak bloom",
-      "tier": "heavy",
-      "status": "projected",
-      "url": "https://www.ishiyamadera.or.jp/flower/autumn",
-      "range": "~Nov 18 - Dec 5",
-      "nt": "Temple states mid-Nov to early Dec."
-    },
-    {
-      "m": "Dec 2026",
-      "d": "1",
-      "dow": "Tue",
-      "iso": "2026-12-01",
-      "jp": "お火焚き",
-      "en": "Ohitaki fire ritual (38 guardian shrines)",
-      "tier": "note",
-      "status": "projected",
-      "url": "https://www.ishiyamadera.or.jp/info/info-event/regular-event"
-    },
     {
       "m": "Dec 2026",
       "d": "6",
