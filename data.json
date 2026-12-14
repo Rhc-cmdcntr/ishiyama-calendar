@@ -1,31 +1,8 @@
 {
-  "updated": "7 Dec 2026",
-  "windowLabel": "7 Dec 2026 to end Jun 2027",
-  "nextRefresh": "Mon 14 Dec 2026, 07:00 JST",
+  "updated": "14 Dec 2026",
+  "windowLabel": "14 Dec 2026 to end Jun 2027",
+  "nextRefresh": "Mon 21 Dec 2026, 07:00 JST",
   "events": [
-    {
-      "m": "Dec 2026",
-      "d": "6",
-      "dow": "Sun",
-      "iso": "2026-12-06",
-      "jp": "仏名会",
-      "en": "Butsumyo-e (multi-day Buddha-name recitation service)",
-      "tier": "block",
-      "status": "projected",
-      "url": "https://www.ishiyamadera.or.jp/info/info-event/regular-event",
-      "range": "Dec 6 - 8"
-    },
-    {
-      "m": "Dec 2026",
-      "d": "13",
-      "dow": "Sun",
-      "iso": "2026-12-13",
-      "jp": "写経会",
-      "en": "Sutra-copying session (2nd Sunday)",
-      "tier": "heavy",
-      "status": "projected",
-      "url": "https://www.ishiyamadera.or.jp/info/info-event/regular-event"
-    },
     {
       "m": "Dec 2026",
       "d": "18",
@@ -305,6 +282,17 @@
       "url": "https://www.ishiyamadera.or.jp/info/info-event/regular-event",
       "range": "21 · 26 · 28",
       "nt": "Devotional monthly days (Kobo Daishi 21st, Bishamon 26th, Fudo 28th). No operational impact."
+    },
+    {
+      "m": "Jun 2027",
+      "d": "13",
+      "dow": "Sun",
+      "iso": "2027-06-13",
+      "jp": "写経会",
+      "en": "Sutra-copying session (2nd Sunday)",
+      "tier": "heavy",
+      "status": "projected",
+      "url": "https://www.ishiyamadera.or.jp/info/info-event/regular-event"
     }
   ]
 }
